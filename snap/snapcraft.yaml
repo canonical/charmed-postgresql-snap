@@ -1,7 +1,7 @@
 # yamllint disable rule:line-length
 name: charmed-postgresql
 base: core26
-version: '18.6'
+version: '18.7'
 summary: Charmed PostgreSQL in a snap.
 description: |
   PostgreSQL is a free and open-source relational database management
@@ -34,6 +34,9 @@ package-repositories:
     ppa: data-platform/python-pysyncobj
   - type: apt
     ppa: data-platform/postgresql-ldap-sync
+  - type: apt
+    ppa: canonical-server/postgresql-sru-preparation
+
 
 layout:
   /usr/bin/perl:
