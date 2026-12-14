@@ -3,7 +3,7 @@
 set -eo pipefail
 
 if [ -z "${SNAP}" ]; then
-    exec /usr/bin/pgbackrest_exporter \
+    exec /usr/bin/prometheus-pgbackrest-exporter \
         --backrest.config="/etc/pgbackrest.conf" "$@"
 else
     # For security measures, daemons should not be run as sudo.
@@ -13,7 +13,7 @@ else
         --reuid _daemon_ \
         --regid _daemon_ \
         -- \
-        "${SNAP}/usr/bin/pgbackrest_exporter" \
+        "${SNAP}/usr/bin/prometheus-pgbackrest-exporter" \
         --backrest.config="/var/snap/charmed-postgresql/current/etc/pgbackrest/pgbackrest.conf" "$@"
 fi
 
