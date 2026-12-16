@@ -303,6 +303,8 @@ parts:
       - postgresql-14-pgvector
       - postgresql-14-pgaudit
       - timescaledb
+      # Dependency for postgresql-plpython3-14 >= 14.25-0ubuntu0.22.04.2
+      - libexpat1
     organize:
       usr/share/doc/postgresql/copyright: licenses/COPYRIGHT-postgresql
       usr/share/doc/util-linux/copyright: licenses/COPYRIGHT-util-linux
@@ -334,6 +336,7 @@ parts:
       usr/share/doc/postgresql-14-pgaudit/copyright: licenses/COPYRIGHT-pgaudit
       usr/share/doc/timescaledb-postgresql-14/copyright: licenses/COPYRIGHT-timescaledb
       usr/share/doc/golang-github-woblerr-pgbackrest-exporter/copyright: licenses/COPYRIGHT-pgbackrest-exporter
+      usr/share/doc/libexpat1/copyright: licenses/COPYRIGHT-libexpat1
   snap-license:
     plugin: dump
     source: .
